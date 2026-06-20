@@ -1,0 +1,44 @@
+{
+    "Decision Tree Classifier": {
+        "Best Parameters": {
+            "model__max_depth": 3,
+            "model__max_features": "log2",
+            "model__min_samples_leaf": 1,
+            "model__min_samples_split": 2
+        }
+    },
+    "Random Forest Classifier": {
+        "Best Parameters": {
+            "model__max_depth": 5,
+            "model__max_features": "sqrt",
+            "model__min_samples_leaf": 2,
+            "model__min_samples_split": 10,
+            "model__n_estimators": 200
+        }
+    },
+    "Gradient Classifier": {
+        "Best Parameters": {
+            "model__learning_rate": 0.01,
+            "model__max_depth": 3,
+            "model__min_samples_leaf": 1,
+            "model__min_samples_split": 2,
+            "model__n_estimators": 100,
+            "model__subsample": 0.8
+        }
+    },
+    "XGBoosting Classifier": {
+        "Best Parameters": {
+            "model__colsample_bytree": 1.0,
+            "model__gamma": 0,
+            "model__learning_rate": 0.01,
+            "model__max_depth": 3,
+            "model__n_estimators": 100,
+            "model__subsample": 0.9
+        }
+    },
+    "KNeighbors Classifier": {
+        "Best Parameters": {
+            "model__n_neighbors": 20
+        }
+    }
+}
